@@ -21,5 +21,5 @@ ficha se rechaza**.
 
 ## El fuente vive en el repo del juego
 
-`toniRamos/black-hole-cascade` → `privacy/index.html`. **Al editarlo hay que copiarlo aquí o divergen**, y
+`toniRamos/knockdown-cascade` → `privacy/index.html`. **Al editarlo hay que copiarlo aquí o divergen**, y
 ningún test lo puede cazar porque el otro repo no está en este clon.
